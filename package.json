@@ -42,7 +42,7 @@
 		"@biomejs/backend-jsonrpc": "2.6.9",
 		"@biomejs/js-api": "6.1.0",
 		"@biomejs/wasm-nodejs": "2.6.9",
-		"@playform/pipe": "0.1.6",
+		"@playform/pipe": "0.1.7",
 		"astro": "*",
 		"deepmerge-ts": "8.0.2"
 	},
